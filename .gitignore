@@ -1,5 +1,5 @@
 venv/
 .env
-dataset/
 __pycache__/
 *.pyc
+dataset/
