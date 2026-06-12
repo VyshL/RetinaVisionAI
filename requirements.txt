@@ -1,0 +1,7 @@
+streamlit
+tensorflow
+numpy
+opencv-python-headless
+reportlab
+python-dotenv
+google-generativeai
